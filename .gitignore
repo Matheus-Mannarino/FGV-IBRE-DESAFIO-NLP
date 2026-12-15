@@ -1,0 +1,27 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Testes
+.pytest_cache/
+.coverage
+
+# Variáveis de ambiente
+.env
+
+# Embeddings gerados
+resultados/embeddings.npy
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
