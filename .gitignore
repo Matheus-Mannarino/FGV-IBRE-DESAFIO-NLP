@@ -20,7 +20,7 @@ __pycache__/
 .env
 
 # Embeddings gerados
-resultados/embeddings.npy
+resultados/embeddings.npz
 
 # Sistema operacional
 .DS_Store

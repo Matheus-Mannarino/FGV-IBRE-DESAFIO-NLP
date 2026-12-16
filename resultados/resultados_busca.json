@@ -1,0 +1,110 @@
+[
+    {
+        "consulta":"déficit fiscal e endividamento do governo",
+        "posicao":1,
+        "id":40,
+        "titulo":"Governo central tem déficit primário de R$ 18,4 bilhões em maio",
+        "texto":"As contas do governo central (Tesouro Nacional, Previdência Social e Banco Central) registraram déficit primário de R$ 18,4 bilhões em maio, informou o Tesouro Nacional. O resultado foi pior do que o do mesmo mês do ano anterior, que havia sido negativo em R$ 9,6 bilhões. A despesa total cresceu 7,2% acima da inflação, enquanto a receita líquida avançou 5,1% na mesma comparação.",
+        "categoria":"Contas Públicas",
+        "score":0.87889445
+    },
+    {
+        "consulta":"déficit fiscal e endividamento do governo",
+        "posicao":2,
+        "id":60,
+        "titulo":"Dívida bruta do governo geral sobe para 78,1% do PIB",
+        "texto":"A Dívida Bruta do Governo Geral (DBGG) subiu para 78,1% do PIB em setembro, elevação de 0,6 ponto percentual em relação a agosto, informou o Banco Central. O aumento reflete o resultado primário negativo e os juros nominais apropriados. Projeções do mercado indicam que a relação dívida\/PIB pode ultrapassar 80% até o fim do próximo ano caso não haja melhora fiscal.",
+        "categoria":null,
+        "score":0.87142372
+    },
+    {
+        "consulta":"déficit fiscal e endividamento do governo",
+        "posicao":3,
+        "id":1,
+        "titulo":"Despesa com juros da dívida pública chega a 6,2% do PIB em doze meses",
+        "texto":"O gasto do setor público com juros nominais somou R$ 745 bilhões em doze meses até setembro, o equivalente a 6,2% do PIB, informou o Banco Central. O valor reflete o patamar elevado da taxa Selic e o aumento do estoque da dívida. Somando o déficit primário, o resultado nominal das contas públicas foi negativo em 8,1% do PIB.",
+        "categoria":"Contas Públicas",
+        "score":0.87111664
+    },
+    {
+        "consulta":"queda da atividade industrial",
+        "posicao":1,
+        "id":48,
+        "titulo":"Produção industrial recua 0,9% em abril e interrompe sequência de altas",
+        "texto":"A produção industrial brasileira caiu 0,9% em abril na comparação com março, na série livre de efeitos sazonais, informou o IBGE. A queda foi disseminada: 17 dos 25 ramos pesquisados registraram resultado negativo. O segmento de veículos automotores foi o que mais contribuiu para o recuo, afetado por paradas programadas em fábricas.",
+        "categoria":"Atividade Econômica",
+        "score":0.9019649
+    },
+    {
+        "consulta":"queda da atividade industrial",
+        "posicao":2,
+        "id":63,
+        "titulo":"Indústria fecha vagas em dois meses seguidos, mostram dados do Caged",
+        "texto":"O setor industrial apresentou saldo negativo de 14 mil postos de trabalho formais em agosto, após fechar 9 mil vagas em julho. As maiores demissões ocorreram nas indústrias têxtil, de calçados e de máquinas e equipamentos. Entidades do setor atribuem o desempenho à concorrência de importados e ao custo do crédito.",
+        "categoria":"Mercado de Trabalho",
+        "score":0.89096785
+    },
+    {
+        "consulta":"queda da atividade industrial",
+        "posicao":3,
+        "id":33,
+        "titulo":"Taxa de desocupação cai para 6,6% no trimestre encerrado em abril",
+        "texto":"A taxa de desocupação no Brasil recuou para 6,6% no trimestre encerrado em abril, a menor para o período na série histórica, segundo a Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua) do IBGE. O contingente de desocupados caiu para 7,2 milhões de pessoas. O número de trabalhadores com carteira assinada no setor privado subiu 1,4% em relação ao trimestre anterior.",
+        "categoria":null,
+        "score":0.86331701
+    },
+    {
+        "consulta":"valorização do dólar e impacto nas exportações",
+        "posicao":1,
+        "id":47,
+        "titulo":"Nota curta",
+        "texto":"Dólar.",
+        "categoria":null,
+        "score":0.85953593
+    },
+    {
+        "consulta":"valorização do dólar e impacto nas exportações",
+        "posicao":2,
+        "id":22,
+        "titulo":"Dólar fecha acima de R$ 5,50 com aversão a risco no exterior",
+        "texto":"O dólar comercial encerrou o pregão desta sexta-feira cotado a R$ 5,53, alta de 1,1% no dia, no maior valor em quatro meses. A moeda americana se fortaleceu frente a diversas divisas emergentes, em meio ao movimento de aversão a risco nos mercados internacionais. No acumulado de 2024, a divisa acumula valorização de 14% frente ao real.",
+        "categoria":null,
+        "score":0.85784507
+    },
+    {
+        "consulta":"valorização do dólar e impacto nas exportações",
+        "posicao":3,
+        "id":61,
+        "titulo":"Banco Central faz leilão de linha de US$ 2 bilhões para conter volatilidade do câmbio",
+        "texto":"O Banco Central realizou um leilão de venda de dólares com compromisso de recompra no valor de US$ 2 bilhões, com o objetivo de prover liquidez ao mercado de câmbio. A operação ocorreu em dia de forte alta da moeda americana, que chegou a bater R$ 5,60 na máxima. O presidente da instituição disse que o Banco Central atua para corrigir disfuncionalidades e que não há meta de nível para a taxa de câmbio.",
+        "categoria":null,
+        "score":0.85458839
+    },
+    {
+        "consulta":"perda do poder de compra das famílias",
+        "posicao":1,
+        "id":6,
+        "titulo":"Real tem a maior desvalorização entre moedas emergentes em 2024",
+        "texto":"O real é a moeda com maior perda frente ao dólar entre as principais divisas de países emergentes neste ano, com queda de 15,4%, superando o peso mexicano e o rand sul-africano. Analistas apontam a percepção de risco fiscal e a menor diferença de juros em relação aos Estados Unidos como fatores principais. A depreciação cambial é vista como um risco para a inflação, pois encarece os produtos importados.",
+        "categoria":"Setor Externo e Câmbio",
+        "score":0.85104084
+    },
+    {
+        "consulta":"perda do poder de compra das famílias",
+        "posicao":2,
+        "id":28,
+        "titulo":"Subutilização da força de trabalho cai para 15,7% e é a menor desde 2015",
+        "texto":"A taxa composta de subutilização da força de trabalho, que reúne os desocupados, os subocupados por insuficiência de horas e a força de trabalho potencial, recuou para 15,7% no trimestre encerrado em junho. São 17,9 milhões de pessoas nessa condição. O número de desalentados, que desistiram de procurar emprego, também diminuiu e chegou a 3,2 milhões.",
+        "categoria":"Mercado de Trabalho",
+        "score":0.8449586
+    },
+    {
+        "consulta":"perda do poder de compra das famílias",
+        "posicao":3,
+        "id":56,
+        "titulo":"IPCA de março desacelera para 0,16% com alívio nos preços de alimentos",
+        "texto":"O Índice Nacional de Preços ao Consumidor Amplo (IPCA) avançou 0,16% em março, abaixo dos 0,83% registrados em fevereiro, segundo o IBGE. A queda dos preços dos alimentos consumidos em casa, que recuaram 0,41%, foi o principal fator de alívio no mês. Em doze meses, a inflação oficial acumula 3,93%, dentro do intervalo de tolerância da meta. Os preços administrados, como energia e planos de saúde, tiveram alta de 0,52%.",
+        "categoria":"Inflação",
+        "score":0.84361577
+    }
+]
